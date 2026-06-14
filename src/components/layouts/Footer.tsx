@@ -3,8 +3,8 @@
 const Footer = () => {
 
   return (
-    <div>
-
+    <div style={{ backgroundColor: 'lightcyan'}}>
+      <p>Footer</p>
     </div>
   );
 }

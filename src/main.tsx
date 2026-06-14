@@ -6,13 +6,11 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 
 import './styles/global.css';
 
-// Import your layout and ALL page components
-import Layout from './components/layouts/layout';
+import Layout from './components/layouts/Layout';
 import HomePage from './pages/HomePage';
 import DataPage from './pages/DataPage';
 import SettingsPage from './pages/SettingsPage';
 
-// Define the routes for your application
 const router = createBrowserRouter([
   {
     path: '/',
@@ -23,11 +21,11 @@ const router = createBrowserRouter([
         element: <HomePage />,
       },
       {
-        path: 'about', 
+        path: 'data', 
         element: <DataPage />,
       },
       {
-        path: 'projects', 
+        path: 'settings', 
         element: <SettingsPage />,
       },
     ],
