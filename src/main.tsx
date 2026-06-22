@@ -8,8 +8,9 @@ import './styles/global.css';
 
 import Layout from './components/layouts/Layout';
 import HomePage from './pages/HomePage';
-import DataPage from './pages/DataPage';
+import FilesPage from './pages/FilesPage';
 import SettingsPage from './pages/SettingsPage';
+import UploadPage from './pages/UploadPage';
 
 const router = createBrowserRouter([
   {
@@ -21,8 +22,12 @@ const router = createBrowserRouter([
         element: <HomePage />,
       },
       {
-        path: 'data', 
-        element: <DataPage />,
+        path: 'files', 
+        element: <FilesPage />,
+      },
+      {
+        path: 'upload', 
+        element: <UploadPage />,
       },
       {
         path: 'settings', 

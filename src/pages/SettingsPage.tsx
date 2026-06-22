@@ -1,10 +1,10 @@
-
+import SettingsHeader from '../components/settings/SettingsHeader'
 
 const SettingsPage = () => {
 
   return (
-    <div>
-      <p>Settings Page</p>
+    <div className='w-full'>
+      <SettingsHeader />
     </div>
   );
 }

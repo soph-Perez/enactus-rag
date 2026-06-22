@@ -1,10 +1,10 @@
-
+import HomeHeader from '../components/home/HomeHeader'
 
 const HomePage = () => {
 
   return (
-    <div>
-      <p>HomePage</p>
+    <div className='w-full'>
+      <HomeHeader />
     </div>
   );
 }
