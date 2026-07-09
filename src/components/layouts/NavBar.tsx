@@ -13,14 +13,10 @@ import documentActiveIcon from '../../assets/icons/nav-document-black-icon.png';
 import uploadIcon from '../../assets/icons/nav-upload-white-icon.png';
 import uploadActiveIcon from '../../assets/icons/nav-upload-black-icon.png';
 
-import settingsIcon from '../../assets/icons/nav-setting-white-icon.png';
-import settingsActiveIcon from '../../assets/icons/nav-setting-black-icon.png';
-
 const navLinks = [
   { name: 'Home', href: '/', icon: homeIcon, activeIcon: homeActiveIcon},
   { name: 'Files', href: '/files', icon: documentIcon, activeIcon: documentActiveIcon},
   { name: 'Upload', href: '/upload', icon: uploadIcon, activeIcon: uploadActiveIcon},
-  { name: 'Settings', href: '/settings', icon: settingsIcon, activeIcon: settingsActiveIcon}, 
 ]
 
 const Navbar = () => {

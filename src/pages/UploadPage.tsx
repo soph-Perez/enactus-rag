@@ -1,12 +1,16 @@
-import UploadHeader from '../components/upload/UploadHeader'
+import PageHeader from '../components/common/PageHeader'
 import UploadArea from '../components/upload/UploadArea';
+import MetaDataForm from '../components/upload/MetaDataForm';
 
 const UploadPage = () => {
 
   return (
     <div className='w-full'>
-      <UploadHeader />
+      <PageHeader
+        title="Upload"
+        description="Lorem ipsum dolor sit amet..." />
       <UploadArea />
+      <MetaDataForm />
     </div>
   );
 }

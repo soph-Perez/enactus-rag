@@ -1,9 +1,9 @@
-import uploadButton from "../../assets/images/files/upload-cloud-button.png"
+import uploadButton from "../../assets/images/upload/upload-cloud-button.png"
 
 const UploadArea = () => {
   return(
     <div className="flex flex-col items-center text-center px-8">
-      <div className="border-2 border-dashed border-amber-300 rounded-md w-full flex flex-col items-center py-4">
+      <div className="border-2 border-dashed border-amber-300 rounded-md w-full flex flex-col items-center py-4 bg-[#FAF7EE]">
         <img
           src={uploadButton}
           className="h-15 w-auto"

@@ -9,7 +9,6 @@ import './styles/global.css';
 import Layout from './components/layouts/Layout';
 import HomePage from './pages/HomePage';
 import FilesPage from './pages/FilesPage';
-import SettingsPage from './pages/SettingsPage';
 import UploadPage from './pages/UploadPage';
 
 const router = createBrowserRouter([
@@ -28,10 +27,6 @@ const router = createBrowserRouter([
       {
         path: 'upload', 
         element: <UploadPage />,
-      },
-      {
-        path: 'settings', 
-        element: <SettingsPage />,
       },
     ],
   },
