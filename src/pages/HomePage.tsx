@@ -1,10 +1,12 @@
-
+import PageHeader from '../components/common/PageHeader'
 
 const HomePage = () => {
 
   return (
-    <div>
-      <p>HomePage</p>
+    <div className='w-full'>
+      <PageHeader
+        title="Welcome, Sophia"
+        description="Lorem ipsum dolor sit amet..." />
     </div>
   );
 }
